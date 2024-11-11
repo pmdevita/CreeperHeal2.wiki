@@ -1,9 +1,7 @@
-# Integrating with CreeperHeal2
-
 This is a small guide to setting up and adding CreeperHeal2 to your build dependencies. The guide uses Maven as I 
 unfortunately do not have much experience with Gradle.
 
-## Setup
+# Setup
 
 Since CreeperHeal2's package is hosted on GitHub packages, there is a bit of setup required to 
 build against it. CreeperHeal2's project is also an example of these setup steps if you need help.
