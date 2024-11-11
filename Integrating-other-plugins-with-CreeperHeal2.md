@@ -64,3 +64,36 @@ In your project:
 </dependencies>
 ```
 
+This has to be done because GitHub packages requires a login to access even public packages. Kind of annoying but it works once its set up.
+
+# What is there to integrate with?
+
+First off, there is automated docs for CreeperHeal2's API, both in Javadocs or Dokka depending on if you are using Java or Kotlin respectively.
+
+[Javadocs](https://pmdevita.github.io/CreeperHeal2/javadoc)  
+[Dokka](https://pmdevita.github.io/CreeperHeal2/dokka)
+
+The API pages are still a mess so this is a brief walkthrough of useful utilities within it.
+
+Before you do anything, you'll need a reference to the main CreeperHeal2 plugin object 
+
+```
+Bukkit.getPluginManager().getPlugin("CreeperHeal2");
+```
+
+## Events
+
+### CHExplosionEvent
+
+An event fired when CreeperHeal2 is about to save an explosion's blocks. Useful for masking out blocks, making sure CreeperHeal ignores them.
+
+It's generally best to mask out blocks you don't want CreeperHeal2 and other plugins to touch by listening to explosion events with a priority of NORMAL, LOW, or LOWEST, but if you're specifically trying to stop CreeperHeal2 from touching certain blocks, this event is for you.
+
+## Manager
+
+The explosion manager can be obtained by calling `CreeperHeal2.getManager()`
+
+
+
+
+
