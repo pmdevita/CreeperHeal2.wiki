@@ -24,7 +24,7 @@ In your project:
 
     <servers>
         <server>
-            <id>github-packages</id>
+            <id>creeperheal2</id>
             <username>jcansdale-robot</username>
             <!-- Public token with `read:packages` scope -->
             <password>&#50;&#57;&#100;&#55;&#50;&#97;&#49;&#98;&#53;&#54;&#50;&#55;&#48;&#101;&#54;&#97;&#99;&#101;&#53;&#51;&#49;&#55;&#102;&#102;&#49;&#98;&#52;&#52;&#52;&#50;&#97;&#54;&#99;&#51;&#99;&#101;&#100;&#57;&#101;&#100;</password>
@@ -39,7 +39,7 @@ In your project:
 <repositories>
         ...
         <repository>
-            <id>github-packages</id>
+            <id>creeperheal2</id>
             <name>CreeperHeal2</name>
             <url>https://maven.pkg.github.com/pmdevita/CreeperHeal2url>
             <releases>
